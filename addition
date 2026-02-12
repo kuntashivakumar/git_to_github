@@ -1,4 +1,0 @@
-a=30
-b=49
-print("additio:",a+b)
-
